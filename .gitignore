@@ -1,0 +1,17 @@
+# OS junk
+.DS_Store
+
+# Node
+scraper/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# FlexiWrap runtime outputs
+scraper/output/
+scraper/logs/
+scraper/state/
+scraper/config.json
+
+# Optional local env
+.env
