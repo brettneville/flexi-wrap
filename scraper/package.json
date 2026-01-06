@@ -1,0 +1,20 @@
+{
+  "name": "flexiwrap-scraper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FlexiWrap scraper: pulls listing data from a Flexmls share link and outputs JSON for WordPress consumption.",
+  "main": "run.js",
+  "scripts": {
+    "full": "node run.js --full",
+    "incremental": "node run.js --incremental",
+    "dev": "DEV_LIMIT=25 node run.js --full"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "p-limit": "^7.2.0",
+    "puppeteer": "^24.34.0",
+    "qs": "^6.14.1"
+  }
+}

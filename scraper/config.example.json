@@ -1,0 +1,16 @@
+{
+  "shareUrl": "https://link.flexmls.com/REPLACE_ME,7",
+  "chromePath": "/snap/bin/chromium",
+  "outputDir": "./output",
+  "logsDir": "./logs",
+  "stateDir": "./state",
+  "exportFile": "listings_all.json",
+  "finalFile": "listings_all_with_photos.json",
+  "tmpSuffix": ".next",
+  "devLimit": null,
+  "run": {
+    "validateMinListings": 500,
+    "writeRunSummary": true,
+    "keepLastGoodCopy": true
+  }
+}
